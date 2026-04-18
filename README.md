@@ -1,16 +1,19 @@
-## Hi there 👋
+## Sakib Ahsan Dipto
 
-<!--
-**sakib13/sakib13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+XR Developer and Interaction Designer based in Stockholm, Sweden.
 
-Here are some ideas to get you started:
+I build interactive experiences across virtual reality, mixed reality, games, and gamified simulations. My work involves spatial interaction, physical computing, adaptive narratives, and multisensory design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+MSc in Design for Creative and Immersive Technology from Stockholm University. BSc in Computer Science.
+
+### Core skills
+
+Unity 6 | C# | Meta XR SDK | Meta Quest | VR/MR Development | Hand Tracking | Passthrough MR | ESP32 | Arduino | Ink Narrative Scripting | Interaction Design | HCI Research | Experimental Prototyping
+
+### Portfolio
+
+[glitchvein.com](https://glitchvein.com)
+
+### Contact
+
+sakibahsandipto@gmail.com
